@@ -1,134 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant-TW">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>夜行樂園聖誕交換禮物</title>
-  <meta name="description" content="夜行樂園噗浪企劃的聖誕交換禮物活動：包裝禮物盒、繳交、聖誕節領取禮物。">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>夜行樂園聖誕交換禮物</title>
+    <meta
+      name="description"
+      content="夜行樂園噗浪企劃的聖誕交換禮物活動：包裝禮物盒、繳交、聖誕節領取禮物。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="scene" aria-hidden="true">
+      <div class="wheel-wrap">
+        <img class="wheel-base" src="assets/scene/base.png" alt="" />
+        <svg class="wheel" viewBox="0 0 900 900">
+          <defs>
+            <g id="cabin" fill="currentColor">
+              <rect x="-3.5" y="-2" width="7" height="14" />
+              <path d="M-30 10 H30 L38 21 Q40 26 35 26 H-35 Q-40 26 -38 21 Z" />
+              <path
+                fill-rule="evenodd"
+                d="M-28 25 H28 V62 H-28 Z M-22 30 V57 H-4 V30 Z M4 30 V57 H22 V30 Z"
+              />
+              <path d="M-35 60 H35 L31 82 Q30 87 25 87 H-25 Q-30 87 -31 82 Z" />
+            </g>
+          </defs>
+          <g class="wheel-frame" fill="none" stroke="currentColor">
+            <circle cx="450" cy="450" r="350" stroke-width="10" />
+            <circle cx="450" cy="450" r="286" stroke-width="9" />
+            <circle cx="450" cy="450" r="80" stroke-width="8" />
+            <g stroke-width="7">
+              <line x1="450" y1="450" x2="450.0" y2="98.0" />
+              <line x1="450" y1="450" x2="626.0" y2="145.2" />
+              <line x1="450" y1="450" x2="754.8" y2="274.0" />
+              <line x1="450" y1="450" x2="802.0" y2="450.0" />
+              <line x1="450" y1="450" x2="754.8" y2="626.0" />
+              <line x1="450" y1="450" x2="626.0" y2="754.8" />
+              <line x1="450" y1="450" x2="450.0" y2="802.0" />
+              <line x1="450" y1="450" x2="274.0" y2="754.8" />
+              <line x1="450" y1="450" x2="145.2" y2="626.0" />
+              <line x1="450" y1="450" x2="98.0" y2="450.0" />
+              <line x1="450" y1="450" x2="145.2" y2="274.0" />
+              <line x1="450" y1="450" x2="274.0" y2="145.2" />
+            </g>
+            <circle
+              cx="450"
+              cy="450"
+              r="18"
+              fill="currentColor"
+              stroke="none"
+            />
+            <g class="wheel-bulbs">
+              <circle class="bulb c-red g0" cx="495.7" cy="103.0" r="8" />
+              <circle class="bulb c-green g1" cx="583.9" cy="126.6" r="8" />
+              <circle class="bulb c-white g2" cx="663.1" cy="172.3" r="8" />
+              <circle class="bulb c-red g0" cx="727.7" cy="236.9" r="8" />
+              <circle class="bulb c-green g1" cx="773.4" cy="316.1" r="8" />
+              <circle class="bulb c-white g2" cx="797.0" cy="404.3" r="8" />
+              <circle class="bulb c-red g0" cx="797.0" cy="495.7" r="8" />
+              <circle class="bulb c-green g1" cx="773.4" cy="583.9" r="8" />
+              <circle class="bulb c-white g2" cx="727.7" cy="663.1" r="8" />
+              <circle class="bulb c-red g0" cx="663.1" cy="727.7" r="8" />
+              <circle class="bulb c-green g1" cx="583.9" cy="773.4" r="8" />
+              <circle class="bulb c-white g2" cx="495.7" cy="797.0" r="8" />
+              <circle class="bulb c-red g0" cx="404.3" cy="797.0" r="8" />
+              <circle class="bulb c-green g1" cx="316.1" cy="773.4" r="8" />
+              <circle class="bulb c-white g2" cx="236.9" cy="727.7" r="8" />
+              <circle class="bulb c-red g0" cx="172.3" cy="663.1" r="8" />
+              <circle class="bulb c-green g1" cx="126.6" cy="583.9" r="8" />
+              <circle class="bulb c-white g2" cx="103.0" cy="495.7" r="8" />
+              <circle class="bulb c-red g0" cx="103.0" cy="404.3" r="8" />
+              <circle class="bulb c-green g1" cx="126.6" cy="316.1" r="8" />
+              <circle class="bulb c-white g2" cx="172.3" cy="236.9" r="8" />
+              <circle class="bulb c-red g0" cx="236.9" cy="172.3" r="8" />
+              <circle class="bulb c-green g1" cx="316.1" cy="126.6" r="8" />
+              <circle class="bulb c-white g2" cx="404.3" cy="103.0" r="8" />
+            </g>
+          </g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+          <g class="cab"><use href="#cabin" /></g>
+        </svg>
+      </div>
+    </div>
 
-<div class="scene" aria-hidden="true">
-  <div class="wheel-wrap">
-    <img class="wheel-base" src="assets/scene/base.png" alt="">
-    <svg class="wheel" viewBox="0 0 900 900">
-      <defs>
-        <g id="cabin" fill="currentColor">
-          <rect x="-3.5" y="-2" width="7" height="14"/>
-          <path d="M-30 10 H30 L38 21 Q40 26 35 26 H-35 Q-40 26 -38 21 Z"/>
-          <path fill-rule="evenodd" d="M-28 25 H28 V62 H-28 Z M-22 30 V57 H-4 V30 Z M4 30 V57 H22 V30 Z"/>
-          <path d="M-35 60 H35 L31 82 Q30 87 25 87 H-25 Q-30 87 -31 82 Z"/>
-        </g>
-      </defs>
-      <g class="wheel-frame" fill="none" stroke="currentColor">
-        <circle cx="450" cy="450" r="350" stroke-width="10"/>
-        <circle cx="450" cy="450" r="286" stroke-width="9"/>
-        <circle cx="450" cy="450" r="80" stroke-width="8"/>
-        <g stroke-width="7"><line x1="450" y1="450" x2="450.0" y2="98.0"/><line x1="450" y1="450" x2="626.0" y2="145.2"/><line x1="450" y1="450" x2="754.8" y2="274.0"/><line x1="450" y1="450" x2="802.0" y2="450.0"/><line x1="450" y1="450" x2="754.8" y2="626.0"/><line x1="450" y1="450" x2="626.0" y2="754.8"/><line x1="450" y1="450" x2="450.0" y2="802.0"/><line x1="450" y1="450" x2="274.0" y2="754.8"/><line x1="450" y1="450" x2="145.2" y2="626.0"/><line x1="450" y1="450" x2="98.0" y2="450.0"/><line x1="450" y1="450" x2="145.2" y2="274.0"/><line x1="450" y1="450" x2="274.0" y2="145.2"/></g>
-        <circle cx="450" cy="450" r="18" fill="currentColor" stroke="none"/>
-        <g class="wheel-bulbs"><circle class="bulb c-red g0" cx="495.7" cy="103.0" r="8"/><circle class="bulb c-green g1" cx="583.9" cy="126.6" r="8"/><circle class="bulb c-white g2" cx="663.1" cy="172.3" r="8"/><circle class="bulb c-red g0" cx="727.7" cy="236.9" r="8"/><circle class="bulb c-green g1" cx="773.4" cy="316.1" r="8"/><circle class="bulb c-white g2" cx="797.0" cy="404.3" r="8"/><circle class="bulb c-red g0" cx="797.0" cy="495.7" r="8"/><circle class="bulb c-green g1" cx="773.4" cy="583.9" r="8"/><circle class="bulb c-white g2" cx="727.7" cy="663.1" r="8"/><circle class="bulb c-red g0" cx="663.1" cy="727.7" r="8"/><circle class="bulb c-green g1" cx="583.9" cy="773.4" r="8"/><circle class="bulb c-white g2" cx="495.7" cy="797.0" r="8"/><circle class="bulb c-red g0" cx="404.3" cy="797.0" r="8"/><circle class="bulb c-green g1" cx="316.1" cy="773.4" r="8"/><circle class="bulb c-white g2" cx="236.9" cy="727.7" r="8"/><circle class="bulb c-red g0" cx="172.3" cy="663.1" r="8"/><circle class="bulb c-green g1" cx="126.6" cy="583.9" r="8"/><circle class="bulb c-white g2" cx="103.0" cy="495.7" r="8"/><circle class="bulb c-red g0" cx="103.0" cy="404.3" r="8"/><circle class="bulb c-green g1" cx="126.6" cy="316.1" r="8"/><circle class="bulb c-white g2" cx="172.3" cy="236.9" r="8"/><circle class="bulb c-red g0" cx="236.9" cy="172.3" r="8"/><circle class="bulb c-green g1" cx="316.1" cy="126.6" r="8"/><circle class="bulb c-white g2" cx="404.3" cy="103.0" r="8"/></g>
-      </g>
-      <g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g><g class="cab"><use href="#cabin"/></g>
-    </svg>
-  </div>
-</div>
+    <header class="hero">
+      <svg class="string-lights" aria-hidden="true"></svg>
+      <div class="sleigh" aria-hidden="true">
+        <img src="assets/scene/sleigh.png" alt="" />
+      </div>
+      <p class="hero-kicker">夜行樂園</p>
+      <h1 aria-label="聖誕交換禮物">
+        聖誕交換<span class="relic" aria-hidden="true"
+          ><span class="relic-a">禮物</span
+          ><span class="relic-b">遺物</span></span
+        >
+      </h1>
+      <p class="hero-en" lang="en">Christmas Gift Exchange</p>
+      <p class="lede">
+        是誰有著白色的大鬍子、鮮紅的代表色……而且會給你免費的東西呢？沒錯！就是我們的共產主義搖滾巨星──卡爾·馬克思！為了紀念這個特別的日子，我們來交換禮物吧。
+      </p>
+      <nav class="hero-nav" aria-label="頁面導覽">
+        <a href="#rules">注意事項</a>
+        <a href="#join">參加方式</a>
+        <a href="make.html">包裝禮物</a>
+        <a href="#draw">領取禮物</a>
+      </nav>
+    </header>
 
-<header class="hero">
-  <svg class="string-lights" aria-hidden="true"></svg>
-  <div class="sleigh" aria-hidden="true"><img src="assets/scene/sleigh.png" alt=""></div>
-  <p class="hero-kicker">夜行樂園</p>
-  <h1 aria-label="聖誕交換禮物">聖誕交換<span class="relic" aria-hidden="true"><span class="relic-a">禮物</span><span class="relic-b">遺物</span></span></h1>
-  <p class="hero-en" lang="en">Christmas Gift Exchange</p>
-  <p class="lede">【待填：標題下的說明】替你的角色包一份禮物，聖誕夜在樂園裡交換。每個人都會送出一份、也收到一份。</p>
-  <nav class="hero-nav" aria-label="頁面導覽">
-    <a href="#rules">注意事項</a>
-    <a href="#join">參加方式</a>
-    <a href="make.html">包裝禮物</a>
-    <a href="#draw">領取禮物</a>
-  </nav>
-</header>
+    <main>
+      <section id="rules" class="block">
+        <h2>注意事項</h2>
+        <ul class="rules">
+          <li>
+            一位玩家角色限繳交「一份」禮物，收件截止日（2026/12/23
+            23:59）前都可以重新繳交，主辦會以最後一次繳交的內容為主；重新繳交禮物，需要填寫第一次取得的驗證碼。
+          </li>
+          <br />
+          <li>有施才有得，一分贈禮換一份回禮。</li>
+          <br />
+          <li>
+            交換禮物採記名制：收禮者會得知送禮者的角色編號與名稱，卡片部分亦會屬名。歡迎拿到禮物之後去找對方幹架……我是說，牽RP。
+          </li>
+          <br />
+          <li>
+            因為技術問題（？），送出禮物後會獲得一組專屬的 5
+            碼「驗證碼」，領取禮物、提交修改內容時會使用，請務必牢記。如不幸丟失，請私噗給主辦，我將拯救你！
+          </li>
+          <br />
+          <li>
+            禮物內容請符合企劃規範，請勿投遞包含限制級（血腥、色情）內容的禮物，也不收取針對特定玩家、或讓人不愉快的內容物──主辦方保有退件的權利。
+          </li>
+          <br />
+          <li>
+            禮物盒製作包含一個簡單的編輯器，如想自己繪製禮物盒，請交 800×800 px
+            的 PNG 透明背景檔案 （2MB 以內），並在包裝頁選「我會自己動手畫」繳交。
+          </li>
+          <br />
+          <li>請勿使用、外傳於《AAD II 夜行樂園》以外的企劃、活動。</li>
+        </ul>
+      </section>
 
-<main>
+      <section id="gift-rules" class="block">
+        <h2>禮物規範</h2>
+        <p>【待填：一兩句說明】樂園裡的東西，多半是漂流者留下來的。</p>
+        <table class="do-dont">
+          <thead>
+            <tr>
+              <th scope="col" class="do">這些可以當禮物</th>
+              <th scope="col" class="dont">這些不能當禮物</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                一般主題樂園內能找到、或角色身上可以合理攜帶的物品。（同官方攜帶物說明）
+              </td>
 
-  <section id="rules" class="block">
-    <h2>注意事項</h2>
-    <ul class="rules">
-      <li>一個編號限繳交一份禮物。收件截止前可以重新繳交，以最後一次為準；重交時需要填寫第一次拿到的驗證碼。</li>
-      <li>有繳交禮物的人，才能參加交換。</li>
-      <li>交換不匿名：收到禮物的人會看到送禮者的編號和角色名稱，卡片也會署名。歡迎收到禮物後去找對方牽 RP。</li>
-      <li>送出後會拿到一組 5 碼驗證碼，領取禮物時要用，請務必記下來。忘記的話，請用該角色的噗浪帳號私訊主辦。</li>
-      <li>內容請符合企劃規範：不收限制級內容，也不收針對特定玩家或讓人不舒服的內容。主辦保有退件的權利。</li>
-      <li>想自己畫禮物盒的人，請畫成 800×800 的 PNG，檔案 2MB 以內，在包裝頁選「上傳自己畫的」繳交。</li>
-      <li>【待填：其他注意事項】</li>
-    </ul>
-  </section>
+              <td>
+                農用拖拉機、<a
+                  class="roller"
+                  href="https://youtu.be/kIaqZh_gGz4?si=JyjkJlu2dgz2WrVr"
+                  target="_blank"
+                  rel="noopener"
+                  >壓路機</a
+                >、陶朱隱園……或在RP上無法被合理「包裝」的物件。
+              </td>
+            </tr>
+            <tr>
+              <td>因為是交換禮物，請不要送垃圾（？）
+              </br>
+                角色主觀是垃圾，對大眾客觀是垃圾（X）</br>
+                角色主觀是禮物，對大眾客觀是垃圾（O）</br>
+                角色主觀是垃圾，對大眾客觀是禮物（O）
+              </td>
+              <td>
+                官方自動販賣機/深入探索/園區搜索/節慶活動……等事件取得之道具或代幣、紀念幣。
+                （如：綠蛋糕、鵝蛋、高爾夫球桿…… ）
+              </td>
+            </tr>
+            <tr>
+              <td>其他：手作物、食物或在於其他PC交流時獲得的物品都OK。</td>
+              <td>請勿「明確」贈送現實中有指定商標品牌的物品，但致敬、消音處理OK。</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-  <section id="gift-rules" class="block">
-    <h2>禮物規範</h2>
-    <p>【待填：一兩句說明】樂園裡的東西，多半是漂流者留下來的。</p>
-    <table class="do-dont">
-      <thead>
-        <tr><th scope="col" class="do">你可以</th><th scope="col" class="dont">你不可以</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>送在樂園裡合理找得到的東西</td>
-          <!-- 壓路機的連結：把 href="#" 換成圖片或 YouTube 網址 -->
-          <td>送農用拖拉機、<a class="roller" href="#" target="_blank" rel="noopener">壓路機</a></td>
-        </tr>
-        <tr>
-          <td>【待填】</td>
-          <td>送有官方增益或減益效果的物品</td>
-        </tr>
-        <tr>
-          <td>【待填】</td>
-          <td>【待填】</td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
+      <section id="join" class="block">
+        <h2>參加方式</h2>
+        <ol class="steps">
+          <li><strong>填寫基本資料</strong>選擇鎮別，填入編號和角色名稱。</li>
+          <li>
+            <strong>包裝禮物盒</strong
+            >用包裝頁的編輯器挑盒子或提袋、顏色和包裝紙，也可以上傳自己畫的。
+          </li>
+          <li><strong>放進禮物</strong>用文字描述、附一張圖，或兩個都給。</li>
+          <li><strong>寫張卡片</strong>選填，50 字以內。</li>
+          <li>
+            <strong>送出並記下驗證碼</strong>收件截止：【待填：12/?? 23:59】。
+          </li>
+          <li>
+            <strong>聖誕節領取禮物</strong>12/25
+            起到領取頁面輸入編號和驗證碼，打開分到你手上的禮物。開放到【待填：1/??】。
+          </li>
+        </ol>
+      </section>
 
-  <section id="join" class="block">
-    <h2>參加方式</h2>
-    <ol class="steps">
-      <li><strong>填寫基本資料</strong>選擇鎮別，填入編號和角色名稱。</li>
-      <li><strong>包裝禮物盒</strong>用包裝頁的編輯器挑盒子或提袋、顏色和包裝紙，也可以上傳自己畫的。</li>
-      <li><strong>放進禮物</strong>用文字描述、附一張圖，或兩個都給。</li>
-      <li><strong>寫張卡片</strong>選填，50 字以內。</li>
-      <li><strong>送出並記下驗證碼</strong>收件截止：【待填：12/?? 23:59】。</li>
-      <li><strong>聖誕節領取禮物</strong>12/25 起到領取頁面輸入編號和驗證碼，打開分到你手上的禮物。開放到【待填：1/??】。</li>
-    </ol>
-  </section>
+      <section class="block cta">
+        <a class="btn-main btn-big" href="make.html">開始包裝禮物</a>
+        <p class="cta-note">收件截止：【待填：12/?? 23:59】</p>
+      </section>
 
-  <section class="block cta">
-    <a class="btn-main btn-big" href="make.html">開始包裝禮物</a>
-    <p class="cta-note">收件截止：【待填：12/?? 23:59】</p>
-  </section>
+      <section id="draw" class="block">
+        <h2>領取禮物</h2>
+        <a id="draw-link" class="ticket" href="draw.html" aria-disabled="true">
+          <span class="ticket-main">
+            <span class="ticket-title">領取禮物入口</span>
+            <span class="ticket-sub"
+              >12/25 開放，輸入編號和驗證碼就能打開你的禮物。</span
+            >
+          </span>
+          <span class="ticket-stub" id="draw-status">尚未開放</span>
+        </a>
+      </section>
+    </main>
 
-  <section id="draw" class="block">
-    <h2>領取禮物</h2>
-    <a id="draw-link" class="ticket" href="draw.html" aria-disabled="true">
-      <span class="ticket-main">
-        <span class="ticket-title">領取禮物入口</span>
-        <span class="ticket-sub">12/25 開放，輸入編號和驗證碼就能打開你的禮物。</span>
-      </span>
-      <span class="ticket-stub" id="draw-status">尚未開放</span>
-    </a>
-  </section>
+    <footer class="foot">
+      <br>AADII 夜行樂園聖誕交換禮物｜主辦：<a
+                  class="MyId"
+                  href="https://www.plurk.com/UnL_K10228519X"
+                  target="_blank"
+                  rel="noopener"
+                  >K10228519X中之</a></br>
+        本網站製作感謝Claude code、Stack Overflow跟CodePen，圖片素材皆來自Canva。</p>
+    </footer>
 
-</main>
-
-<footer class="foot">
-  <p>夜行樂園聖誕交換禮物｜主辦：【待填】｜素材來源：【待填】</p>
-</footer>
-
-<script src="js/config.js"></script>
-<script src="js/index.js"></script>
-<script src="js/scene.js"></script>
-<script src="js/relic.js"></script>
-</body>
+    <script src="js/config.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/scene.js"></script>
+    <script src="js/relic.js"></script>
+  </body>
 </html>

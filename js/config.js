@@ -89,7 +89,8 @@ window.GIFT_CONFIG = {
 
   // 收件後台（Apps Script 網頁應用程式）的網址，結尾是 /exec
   // 留空 = 示範模式：可以走完流程，但資料不會真的送出
-  endpoint: "",
+  endpoint:
+    "https://script.google.com/macros/s/AKfycbwVCgdwgUDP7_w_WmKvDIljaQk8fH1KjiZNq3czW_Khb8NSwq8Ma1N2Y5aopYbiRgubfw/exec",
 
   // 字數與檔案限制（後台也會再檢查一次，兩邊數字要一致）
   limits: {
