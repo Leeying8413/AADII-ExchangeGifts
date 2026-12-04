@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <rect width="60" height="60" fill="#f4ecda"/>
+  <polygon points="-20,0 -11,0 -71,60 -80,60" fill="#c9392f"/>
+  <polygon points="-11,0 -8,0 -68,60 -71,60" fill="#3f7a4f"/>
+  <polygon points="0,0 9,0 -51,60 -60,60" fill="#c9392f"/>
+  <polygon points="9,0 12,0 -48,60 -51,60" fill="#3f7a4f"/>
+  <polygon points="20,0 29,0 -31,60 -40,60" fill="#c9392f"/>
+  <polygon points="29,0 32,0 -28,60 -31,60" fill="#3f7a4f"/>
+  <polygon points="40,0 49,0 -11,60 -20,60" fill="#c9392f"/>
+  <polygon points="49,0 52,0 -8,60 -11,60" fill="#3f7a4f"/>
+  <polygon points="60,0 69,0 9,60 0,60" fill="#c9392f"/>
+  <polygon points="69,0 72,0 12,60 9,60" fill="#3f7a4f"/>
+  <polygon points="80,0 89,0 29,60 20,60" fill="#c9392f"/>
+  <polygon points="89,0 92,0 32,60 29,60" fill="#3f7a4f"/>
+  <polygon points="100,0 109,0 49,60 40,60" fill="#c9392f"/>
+  <polygon points="109,0 112,0 52,60 49,60" fill="#3f7a4f"/>
+  <polygon points="120,0 129,0 69,60 60,60" fill="#c9392f"/>
+  <polygon points="129,0 132,0 72,60 69,60" fill="#3f7a4f"/>
+</svg>
