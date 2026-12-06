@@ -167,7 +167,7 @@
                 />
                 <p id="num-error" class="error" role="alert"></p>
               </div>
-              <div class="field field-wide">
+              <div class="field field-name">
                 <label class="field-label" for="char-name">角色名稱</label>
                 <input
                   id="char-name"
@@ -179,7 +179,7 @@
                 />
                 <p id="name-error" class="error" role="alert"></p>
               </div>
-              <div class="field field-wide">
+              <div class="field field-full">
                 <label class="field-label" for="plurk">活動用噗浪帳號</label>
                 <input
                   id="plurk"
@@ -192,7 +192,7 @@
                   aria-describedby="plurk-hint plurk-error"
                 />
                 <p id="plurk-hint" class="spec plurk-hint">
-                  若繳交的內容有問題，主辦會以這個帳號聯繫。請注意：如繳交內容須修正，超過12/23號前未回覆，將失去參加資格。
+                  若繳交的內容有問題，主辦會以該帳號聯繫。請注意：如繳交內容須修正，超過12/23號前未回覆，將失去參加資格。
                 </p>
                 <p id="plurk-error" class="error" role="alert"></p>
               </div>
@@ -237,7 +237,7 @@
                   >
                 </div>
                 <p class="stage-note">
-                  格子底代表透明。右下角是OC在企劃中的編號，收到禮者將會知道。
+                  格子底代表透明。右下角是OC在企劃中的編號，收到禮者將會知道您是何方神聖。
                 </p>
               </div>
 
@@ -343,7 +343,7 @@
           <div class="form-step">
             <h3><span class="step-no">3</span>禮物</h3>
             <p class="step-hint">
-              盒子裡裝了什麼？文字描述、圖片皆可，能擇其一，也能圖文並茂！<br />放入禮物之前，再確認一下<a
+              盒子裡裝了什麼？文字描述、圖片能擇其一，也能圖文並茂！<br />放入禮物之前，再確認一下<a
                 href="index.html#gift-rules"
                 target="_blank"
                 rel="noopener"
@@ -357,7 +357,7 @@
                   id="gift-text"
                   rows="5"
                   maxlength="300"
-                  placeholder="一個會在半夜自己哼歌的音樂盒，發條鑰匙不見了。"
+                  placeholder="一頂長耳帽，上面有鐮刀和鐵鎚的標誌，印在墨綠色帽子的正面，你感覺到自己的耳朵受到黨國的擁抱和愛。"
                 ></textarea>
                 <p class="count"><span id="gift-count">0</span> / 300</p>
               </div>
@@ -388,7 +388,7 @@
                   </button>
                 </div>
                 <p class="spec">
-                  PNG、JPG、WebP 或 GIF，5MB 以內。太大的圖會自動縮小。
+                  PNG、JPG、WebP 或 GIF，檔案需小於 5MB 。推薦尺寸1200x900以內，太大的圖會自動縮小。
                 </p>
               </div>
             </div>
@@ -411,7 +411,7 @@
                   id="card-text"
                   rows="3"
                   maxlength="50"
-                  placeholder="聖誕快樂，願你今晚的夢裡有旋轉木馬。"
+                  placeholder="聖誕快樂，祝您今晚能夢見白色大鬍子、眼神如炬的共產主義締造者。"
                 ></textarea>
                 <p class="count"><span id="card-count">0</span> / 50</p>
               </div>
@@ -427,7 +427,7 @@
             <h3><span class="step-no">5</span>送出</h3>
             <div class="field">
               <label class="field-label" for="resubmit-code"
-                >驗證碼<span class="optional">重新繳交才需要填</span></label
+                >驗證碼<span class="optional">（重新繳交才需填寫）</span></label
               >
               <input
                 id="resubmit-code"
@@ -505,7 +505,13 @@
     </main>
 
     <footer class="foot">
-      <p>夜行樂園聖誕交換禮物｜主辦：【待填】｜素材來源：【待填】</p>
+     <br>AADII 夜行樂園聖誕交換禮物｜主辦：<a
+                  class="MyId"
+                  href="https://www.plurk.com/UnL_K10228519X"
+                  target="_blank"
+                  rel="noopener"
+                  >K10228519X中之</a></br>
+        本網站製作感謝Claude code、Stack Overflow跟CodePen，圖片素材皆來自Canva。</p>
     </footer>
 
     <script src="js/config.js"></script>
