@@ -140,6 +140,68 @@ body.unboxing .scene {
   opacity: .85;
 }
 
+/* 標題旁的「非官方」小氣泡 */
+.unofficial {
+  position: relative;
+  display: inline-block;
+  margin-left: .25em;
+  padding: .3em .7em .35em;
+  vertical-align: top;
+  transform: translateY(-.2em) rotate(8deg);
+  border: 2px solid var(--bulb-soft);
+  border-radius: 1em;
+  background: var(--night);
+  color: var(--bulb-soft);
+  font-family: var(--font-body);
+  font-size: max(.8rem, .2em);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .08em;
+  text-shadow: none;
+  white-space: nowrap;
+}
+
+/* 氣泡的小尾巴，指向標題 */
+.unofficial::before,
+.unofficial::after {
+  content: "";
+  position: absolute;
+  left: .6em;
+  border-style: solid;
+}
+
+.unofficial::before {
+  top: 100%;
+  border-width: .55em .5em 0 0;
+  border-color: var(--bulb-soft) transparent transparent;
+}
+
+.unofficial::after {
+  top: calc(100% - 3px);
+  left: calc(.6em + 2px);
+  border-width: .4em .36em 0 0;
+  border-color: var(--night) transparent transparent;
+}
+
+.relic>.unofficial {
+  grid-area: 1 / 2;
+  align-self: start;
+}
+
+/* 寬螢幕：氣泡浮在標題右上角，不會把標題擠歪 */
+@media (min-width: 640px) {
+  .relic:has(.unofficial) {
+    position: relative;
+  }
+
+  .unofficial {
+    position: absolute;
+    left: 100%;
+    top: -.15em;
+    margin-left: .1em;
+  }
+}
+
 /* ---------- 聖誕燈泡（燈串和摩天輪共用） ----------
    紅、綠、白三組輪流亮暗，一格一格的像跑馬燈 */
 :root {
