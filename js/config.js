@@ -103,5 +103,6 @@ window.GIFT_CONFIG = {
   },
 
   // 說明頁的「領取禮物入口」是否亮起（實際能不能領，由後台的 CLAIM_START／CLAIM_END 決定）
-  drawOpen: false,
+  drawOpen: true,
+  claimStart: "2026-12-25T00:00:00+08:00", // 領取頁的「還沒開放」提示只在這個時間前出現
 };

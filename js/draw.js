@@ -4,53 +4,82 @@
    ========================================================= */
 (function () {
   const C = window.GIFT_CONFIG;
-  const $ = s => document.querySelector(s);
+  const $ = (s) => document.querySelector(s);
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let gift = null;   // 後台回傳的禮物資料
+  let gift = null; // 後台回傳的禮物資料
 
   $("#demo-note").hidden = !!C.endpoint;
 
   /* ---------- 輸入 ---------- */
-  $("#claim-num").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, C.idDigits); });
-  $("#claim-code").addEventListener("input", e => { e.target.value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 5); });
+  $("#claim-num").addEventListener("input", (e) => {
+    e.target.value = e.target.value.replace(/\D/g, "").slice(0, C.idDigits);
+  });
+  $("#claim-code").addEventListener("input", (e) => {
+    e.target.value = e.target.value
+      .toUpperCase()
+      .replace(/[^A-Z0-9]/g, "")
+      .slice(0, 5);
+  });
 
   async function fetchGift(town, num, code) {
     if (!C.endpoint) {
       // 示範模式
-      await new Promise(r => setTimeout(r, 500));
+      await new Promise((r) => setTimeout(r, 500));
       return {
-        ok: true, demo: true,
-        me: { id: `${town}-${num.padStart(C.idDigits, "0")}`, name: "你的角色" },
+        ok: true,
+        demo: true,
+        me: {
+          id: `${town}-${num.padStart(C.idDigits, "0")}`,
+          name: "你的角色",
+        },
         giver: { id: "I-003", name: "十九先生" },
         boxImage: "assets/demo/box.png",
         giftImage: null,
-        giftText: "一個會在半夜自己哼歌的音樂盒，發條鑰匙不見了。打開蓋子的時候，好像聞得到很久以前的雪。",
-        card: "聖誕快樂。願你今晚的夢裡有旋轉木馬。"
+        giftText:
+          "一個會在半夜自己哼歌的音樂盒，發條鑰匙不見了。打開蓋子的時候，好像聞得到很久以前的雪。",
+        card: "聖誕快樂。願你今晚的夢裡有旋轉木馬。",
       };
     }
-    const res = await fetch(C.endpoint, { method: "POST", body: JSON.stringify({ action: "claim", town, num, code }) });
+    const res = await fetch(C.endpoint, {
+      method: "POST",
+      body: JSON.stringify({ action: "claim", town, num, code }),
+    });
     return res.json();
   }
 
-  $("#claim-form").addEventListener("submit", async e => {
+  $("#claim-form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const town = document.querySelector('input[name="town"]:checked').value;
-    const num = $("#claim-num").value, code = $("#claim-code").value;
+    const num = $("#claim-num").value,
+      code = $("#claim-code").value;
     const msg = $("#claim-msg");
-    if (!num) { msg.textContent = "請填寫編號。"; $("#claim-num").focus(); return; }
-    if (code.length !== 5) { msg.textContent = "驗證碼是 5 碼英文數字。"; $("#claim-code").focus(); return; }
+    if (!num) {
+      msg.textContent = "請填寫編號。";
+      $("#claim-num").focus();
+      return;
+    }
+    if (code.length !== 5) {
+      msg.textContent = "驗證碼是 5 碼英文數字。";
+      $("#claim-code").focus();
+      return;
+    }
     msg.textContent = "";
     const btn = $("#btn-claim");
-    btn.disabled = true; btn.textContent = "尋找你的禮物…";
+    btn.disabled = true;
+    btn.textContent = "尋找你的禮物…";
     try {
       const r = await fetchGift(town, num, code);
-      if (!r || !r.ok) { msg.textContent = (r && r.error) || "打不開，請稍後再試。"; return; }
+      if (!r || !r.ok) {
+        msg.textContent = (r && r.error) || "打不開，請稍後再試。";
+        return;
+      }
       gift = r;
       showBox();
     } catch {
       msg.textContent = "連不上後台，請檢查網路後再試一次。";
     } finally {
-      btn.disabled = false; btn.textContent = "打開禮物";
+      btn.disabled = false;
+      btn.textContent = "打開禮物";
     }
   });
 
@@ -75,7 +104,8 @@
     const colors = ["#ff5151", "#3fd46a", "#fff6dc", "#bcff3f"];
     for (let i = 0; i < 42; i++) {
       const s = document.createElement("span");
-      const a = Math.random() * Math.PI * 2, d = 140 + Math.random() * 260;
+      const a = Math.random() * Math.PI * 2,
+        d = 140 + Math.random() * 260;
       s.style.setProperty("--dx", `${Math.cos(a) * d}px`);
       s.style.setProperty("--dy", `${Math.sin(a) * d}px`);
       s.style.setProperty("--rot", `${Math.random() * 720 - 360}deg`);
@@ -85,7 +115,7 @@
     }
   }
 
-  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
   $("#gift-box").addEventListener("click", async () => {
     const box = $("#gift-box");
@@ -93,17 +123,17 @@
     box.disabled = true;
     if (!reduced) {
       document.body.classList.add("unboxing"); // 背景摩天輪先暗下去
-      box.classList.add("inflate");            // 膨脹、抖動
+      box.classList.add("inflate"); // 膨脹、抖動
       await wait(2400);
-      box.classList.add("burst");              // 爆開
+      box.classList.add("burst"); // 爆開
       burstSparks();
-      $("#flash").classList.add("on");         // 白光
+      $("#flash").classList.add("on"); // 白光
       await wait(650);
     }
     showResult();
     if (!reduced) {
       await wait(250);
-      $("#flash").classList.remove("on");      // 白光慢慢退掉
+      $("#flash").classList.remove("on"); // 白光慢慢退掉
       document.body.classList.remove("unboxing");
     }
   });
@@ -111,7 +141,8 @@
   /* ---------- 禮物內容 ---------- */
   function showResult() {
     $("#unbox").hidden = true;
-    $("#result-from").textContent = `來自 ${gift.giver.id} ${gift.giver.name} 的禮物`;
+    $("#result-from").textContent =
+      `來自 ${gift.giver.id} ${gift.giver.name} 的禮物`;
     $("#gift-img").src = gift.giftImage || C.defaultGiftImage;
     $("#gift-text").textContent = gift.giftText;
     $("#gift-text").hidden = !gift.giftText;
@@ -130,9 +161,11 @@
   async function renderKeepsake() {
     const frame = document.querySelector('input[name="frame"]:checked').value;
     const canvas = await Keepsake.render(frame, {
-      me: gift.me, giver: gift.giver,
+      me: gift.me,
+      giver: gift.giver,
       giftImage: gift.giftImage || C.defaultGiftImage,
-      giftText: gift.giftText, card: gift.card
+      giftText: gift.giftText,
+      card: gift.card,
     });
     keepsakeUrl = canvas.toDataURL("image/png");
     $("#keepsake-preview").src = keepsakeUrl;
@@ -147,5 +180,16 @@
   });
   $("#btn-replay").addEventListener("click", showBox);
 
-  window.__keepsake = () => keepsakeUrl;   // 測試用
+  window.__keepsake = () => keepsakeUrl; // 測試用
+})();
+/* 0 點前顯示「還沒開放」的提示，時間到自動藏起來 */
+(function () {
+  const el = document.getElementById("early-note");
+  const start = Date.parse((window.GIFT_CONFIG || {}).claimStart || "");
+  if (!el || isNaN(start)) return;
+  const tick = () => {
+    el.hidden = Date.now() >= start;
+    if (!el.hidden) setTimeout(tick, 30000); // 每 30 秒檢查一次，頁面開著跨過 0 點也會消失
+  };
+  tick();
 })();
